@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Floral Color Palette */
+  --blush-pink: #FFB6C1;
+  --blush-pink-light: #FFC0CB;
+  --sage-green: #B2C9AB;
+  --sage-green-dark: #8FA88E;
+  --gold: #D4AF37;
+  --champagne: #F0E68C;
+  --cream: #FFFAF0;
+  --ivory: #FFF8DC;
+  --charcoal: #2C3E50;
+  
+  /* Semantic colors */
+  --background: #FFFAF0;
+  --foreground: #2C3E50;
+}
+
+@theme inline {
+  /* Colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-blush: var(--blush-pink);
+  --color-blush-light: var(--blush-pink-light);
+  --color-sage: var(--sage-green);
+  --color-sage-dark: var(--sage-green-dark);
+  --color-gold: var(--gold);
+  --color-champagne: var(--champagne);
+  --color-cream: var(--cream);
+  --color-ivory: var(--ivory);
+  --color-charcoal: var(--charcoal);
+  
+  /* Typography */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Montserrat', sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sage-green);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sage-green-dark);
+}
